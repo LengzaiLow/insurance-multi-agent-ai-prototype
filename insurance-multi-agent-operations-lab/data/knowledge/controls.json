@@ -1,0 +1,16 @@
+{
+  "schema_version": "1",
+  "_comment": "FICTIONAL control catalogue. Authoritative list of control IDs that risk findings may reference. Each active control names the knowledge base section that defines it.",
+  "controls": [
+    {"control_id": "CTL-INTAKE-01", "title": "Customer identity verification at lodgement", "key_control": true, "status": "active", "defined_in": "RCF-CTRL@2026.1#4.1"},
+    {"control_id": "CTL-INTAKE-02", "title": "Mandatory lodgement data", "key_control": true, "status": "active", "defined_in": "RCF-CTRL@2026.1#4.2"},
+    {"control_id": "CTL-INTAKE-03", "title": "Duplicate and related claim check", "key_control": false, "status": "active", "defined_in": "RCF-CTRL@2026.1#4.3"},
+    {"control_id": "CTL-EVID-03", "title": "Damage evidence sufficiency", "key_control": true, "status": "active", "defined_in": "RCF-CTRL@2026.1#5.1"},
+    {"control_id": "CTL-FRAUD-02", "title": "Theft claim police report verification", "key_control": true, "status": "active", "defined_in": "RCF-CTRL@2026.1#5.2"},
+    {"control_id": "CTL-FRAUD-04", "title": "Fraud indicator screening", "key_control": true, "status": "active", "defined_in": "RCF-CTRL@2026.1#5.3"},
+    {"control_id": "CTL-PRIV-01", "title": "Data minimisation review", "key_control": false, "status": "active", "defined_in": "RCF-CTRL@2026.1#6.1"},
+    {"control_id": "CTL-REC-01", "title": "Claim record completeness and retention", "key_control": false, "status": "active", "defined_in": "RCF-CTRL@2026.1#6.2"},
+    {"control_id": "CTL-CONDUCT-01", "title": "Timely acknowledgement and vulnerability flag", "key_control": false, "status": "active", "defined_in": "RCF-CTRL@2026.1#6.3"},
+    {"control_id": "CTL-INTAKE-00", "title": "Countersigned paper claim form", "key_control": false, "status": "retired", "defined_in": null}
+  ]
+}

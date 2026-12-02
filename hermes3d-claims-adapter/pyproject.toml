@@ -1,0 +1,9 @@
+# Tool configuration only - this repository is not an installable package.
+# Runtime dependency: the AI Insurance Claims Assistant, installed in editable mode from a
+# local clone (README, "Setup"); it brings pydantic, ollama, streamlit and friends.
+# Development dependencies: requirements-dev.txt.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"

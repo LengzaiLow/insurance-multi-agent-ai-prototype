@@ -1,0 +1,36 @@
+# Streamlit settings for the read-only report viewer (visual system 2026-11-15: the FMI platform
+# theme shared with the claims assistant and the FMI operations portals). start-viewer.ps1 runs
+# Streamlit from this folder so these settings apply.
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Listen on this machine only, also when Streamlit is started from this folder without
+# start-viewer.ps1 (which passes --server.address 127.0.0.1 as well).
+address = "127.0.0.1"
+
+[client]
+# Hide developer menus (Deploy, settings) in the demo.
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0369A1"
+backgroundColor = "#F4F6FA"
+secondaryBackgroundColor = "#E9EEF5"
+textColor = "#14213D"
+linkColor = "#1D4ED8"
+borderColor = "#D3DCE8"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+headingFontSizes = ["2rem", "1.6rem", "1.3rem", "1.1rem", "1rem", "0.95rem"]
+dataframeHeaderBackgroundColor = "#EEF2F8"
+redColor = "#B42318"
+orangeColor = "#B54708"
+yellowColor = "#8A5A00"
+greenColor = "#067647"
+blueColor = "#1D4ED8"
+grayColor = "#475467"

@@ -1,0 +1,41 @@
+# Saved claim review reports (runtime data; generated per review)
+report_snapshots/
+
+# PRIVATE notes and learning reports - never commit or publish
+IMPLEMENTATION_REPORT.md
+local_learning_reports/
+private/
+*.private.md
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python environments, build artefacts and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Runtime logs and temporary files
+*.log
+logs/
+audit_logs/
+*.tmp
+*.json.tmp
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

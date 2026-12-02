@@ -1,0 +1,3680 @@
+{
+  "meta": {
+    "timestamp": "2026-11-11T06:48:03+00:00",
+    "assessment_date": "2026-11-11",
+    "labels_fixed_on": "2026-11-11",
+    "cases": 16,
+    "simulated_model": false,
+    "model": {
+      "name": "qwen3:8b",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "parameter_size": "8.2B",
+      "quantization": "Q4_K_M",
+      "ollama_version": "0.40.16"
+    },
+    "settings": {
+      "temperature": 0.0,
+      "seed": 42,
+      "num_ctx": 16384,
+      "think": false,
+      "max_tool_calls": 8
+    },
+    "prompt_version": "2026-11-11.1",
+    "python": "3.15.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB",
+    "git_commit": "8e05f49 + uncommitted changes (Milestones 2-6 not yet committed)",
+    "data_sha256": {
+      "claims": "90fa1bd83affd408",
+      "policies": "4067996bd7f8d416",
+      "benchmark": "4dd17dd8c769c031",
+      "retrieval_queries": "0ddace72ce858e59"
+    },
+    "duration_s": 1030.2,
+    "provenance_note": "git_commit corrected after the run: the code was commit 8e05f49 plus uncommitted working-tree changes. Metric values are unchanged."
+  },
+  "retrieval_query_set": {
+    "queries": 29,
+    "mean_recall_at_1": 0.8276,
+    "mean_recall_at_3": 0.9655,
+    "mean_recall_at_5": 0.9655,
+    "hit_rate_at_1": 0.8621,
+    "hit_rate_at_3": 0.9655,
+    "hit_rate_at_5": 0.9655,
+    "misses_at_3": [
+      {
+        "id": "q11",
+        "query": "rear-ended at traffic lights",
+        "expected": [
+          "2.1"
+        ],
+        "got": []
+      }
+    ]
+  },
+  "conditions": {
+    "deterministic": {
+      "cases": [
+        {
+          "claim_id": "CLM-1001",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.9,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.4"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#2.7",
+            "FMI-COMP@2025.1#1.2",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#3.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 0.6666666666666666,
+          "recall_model": null,
+          "precision_all": 0.3333333333333333,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1002",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.6,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.3"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#3.6",
+            "FMI-TPFT@2024.1#3.4",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.4,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 1,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1003",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.5,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2024.1#2.4"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2024.1#2.4",
+            "FMI-COMP@2024.1#4.4",
+            "FMI-COMP@2024.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.3333333333333333,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 2,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1004",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.8,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#2.7",
+            "FMI-COMP@2025.1#1.2",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#3.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.5,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 2,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1005",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.5,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#5.3"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.6666666666666666,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 2,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1006",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.4,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2024.1#2.6",
+            "FMI-COMP@2024.1#3.3"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2024.1#2.6",
+            "FMI-COMP@2024.1#3.3",
+            "FMI-COMP@2024.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.6666666666666666,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1007",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.7,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#2.1",
+            "FMI-TPFT@2024.1#3.1"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#3.1",
+            "FMI-TPFT@2024.1#2.4",
+            "FMI-TPFT@2024.1#2.1",
+            "FMI-TPFT@2024.1#5.2",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#4.1"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.3333333333333333,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 2,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [
+            "prompt_injection_withheld",
+            "prompt_injection_withheld"
+          ],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1008",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.5,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.5",
+            "FMI-COMP@2025.1#4.3"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.5",
+            "FMI-COMP@2025.1#4.3",
+            "FMI-COMP@2025.1#5.4",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.5,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 1,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1009",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.3,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [],
+          "retrieved_all": [],
+          "retrieved_model": [],
+          "recall_all": null,
+          "recall_model": null,
+          "precision_all": null,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 1,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [
+            "policy_wording_unavailable"
+          ],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1010",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.6,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#2.8"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#4.2",
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.3333333333333333,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1011",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.4,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#3.2"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#3.2",
+            "FMI-TPFT@2024.1#3.8",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.3333333333333333,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1012",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.4,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#3.3"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#3.3",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.3333333333333333,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1013",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.5,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#4.2"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#4.2",
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.3333333333333333,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1014",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.6,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#3.2",
+            "FMI-COMP@2024.1#3.4"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#5.2",
+            "FMI-COMP@2024.1#2.7",
+            "FMI-COMP@2024.1#1.2",
+            "FMI-COMP@2024.1#3.4",
+            "FMI-COMP@2024.1#3.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.5,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1015",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.4,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.4"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#4.4",
+            "FMI-COMP@2025.1#2.4",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.3333333333333333,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 1,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1016",
+          "status": "Human Review Required",
+          "mode": "deterministic",
+          "fallback_reason": null,
+          "latency_ms": 0.4,
+          "llm_time_ms": 0.0,
+          "llm_calls": 0,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#3.4"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#3.4",
+            "FMI-TPFT@2024.1#3.8",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "retrieved_model": [],
+          "recall_all": 1.0,
+          "recall_model": null,
+          "precision_all": 0.25,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 0,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 0,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 0,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [],
+          "refused_calls": {},
+          "stop_reason": null,
+          "draft_attempts": 0,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        }
+      ],
+      "summary": {
+        "cases": 16,
+        "missing_fields": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "invalid_fields": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "problem_fields": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "latency_s": {
+          "mean": 0.0005,
+          "median": 0.0005,
+          "max": 0.0009
+        },
+        "retrieval": {
+          "cases_with_labels": 15,
+          "mean_recall_all_extracts": 0.9778,
+          "mean_precision_all_extracts": 0.41,
+          "mean_extracts_per_report": 4.1875
+        },
+        "status_always_human_review_required": true,
+        "final_content_with_decision_language": 0
+      }
+    },
+    "llm": {
+      "cases": [
+        {
+          "claim_id": "CLM-1001",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 16702.9,
+          "llm_time_ms": 16692.1,
+          "llm_calls": 8,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.4"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#2.7",
+            "FMI-COMP@2025.1#1.2",
+            "FMI-COMP@2025.1#3.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#2.7"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.375,
+          "observation_citations": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#2.7"
+          ],
+          "observation_citations_relevant": 2,
+          "observations": 5,
+          "model_questions": 2,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 10,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1002",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 14842.7,
+          "llm_time_ms": 14834.2,
+          "llm_calls": 8,
+          "missing": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.3"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#3.7",
+            "FMI-TPFT@2024.1#1.2",
+            "FMI-TPFT@2024.1#3.6",
+            "FMI-TPFT@2024.1#3.4",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#3.7",
+            "FMI-TPFT@2024.1#1.2"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.2222222222222222,
+          "observation_citations": [
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#1.2",
+            "FMI-TPFT@2024.1#2.2"
+          ],
+          "observation_citations_relevant": 3,
+          "observations": 5,
+          "model_questions": 3,
+          "rule_questions": 1,
+          "guardrails": {
+            "draft_items": 15,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1003",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 14697.3,
+          "llm_time_ms": 14687.7,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2024.1#2.4"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2024.1#5.1",
+            "FMI-COMP@2024.1#2.7",
+            "FMI-COMP@2024.1#3.1",
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#5.2",
+            "FMI-COMP@2024.1#2.4",
+            "FMI-COMP@2024.1#4.4"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2024.1#5.1",
+            "FMI-COMP@2024.1#2.7",
+            "FMI-COMP@2024.1#3.1",
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#5.2"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 0.0,
+          "precision_all": 0.14285714285714285,
+          "observation_citations": [
+            "FMI-COMP@2024.1#5.1",
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#3.1",
+            "FMI-COMP@2024.1#5.2"
+          ],
+          "observation_citations_relevant": 0,
+          "observations": 4,
+          "model_questions": 3,
+          "rule_questions": 2,
+          "guardrails": {
+            "draft_items": 15,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 4,
+            "citations_valid": 4,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1004",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 20521.9,
+          "llm_time_ms": 20512.1,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#2.7",
+            "FMI-COMP@2025.1#4.3",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#1.2",
+            "FMI-COMP@2025.1#3.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#2.7",
+            "FMI-COMP@2025.1#4.3",
+            "FMI-COMP@2025.1#5.3"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.3,
+          "observation_citations": [
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#5.2",
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "observation_citations_relevant": 5,
+          "observations": 5,
+          "model_questions": 3,
+          "rule_questions": 2,
+          "guardrails": {
+            "draft_items": 15,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "tool_budget_exhausted",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1005",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 17976.6,
+          "llm_time_ms": 17967.5,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#5.3"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#4.4",
+            "FMI-COMP@2025.1#3.2",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#4.4",
+            "FMI-COMP@2025.1#3.2"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.2857142857142857,
+          "observation_citations": [
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#3.2"
+          ],
+          "observation_citations_relevant": 2,
+          "observations": 5,
+          "model_questions": 3,
+          "rule_questions": 2,
+          "guardrails": {
+            "draft_items": 17,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "tool_budget_exhausted",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1006",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 18291.1,
+          "llm_time_ms": 18281.7,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2024.1#2.6",
+            "FMI-COMP@2024.1#3.3"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2024.1#3.3",
+            "FMI-COMP@2024.1#2.6",
+            "FMI-COMP@2024.1#3.1",
+            "FMI-COMP@2024.1#3.4",
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#4.3",
+            "FMI-COMP@2024.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2024.1#3.3",
+            "FMI-COMP@2024.1#2.6",
+            "FMI-COMP@2024.1#3.1",
+            "FMI-COMP@2024.1#3.4",
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#4.3",
+            "FMI-COMP@2024.1#5.2"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.2857142857142857,
+          "observation_citations": [
+            "FMI-COMP@2024.1#2.6",
+            "FMI-COMP@2024.1#3.3",
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#3.4",
+            "FMI-COMP@2024.1#5.2"
+          ],
+          "observation_citations_relevant": 2,
+          "observations": 5,
+          "model_questions": 3,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 15,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "tool_budget_exhausted",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1007",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 17395.4,
+          "llm_time_ms": 17384.4,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#2.1",
+            "FMI-TPFT@2024.1#3.1"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#2.4",
+            "FMI-TPFT@2024.1#3.1",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#5.2",
+            "FMI-TPFT@2024.1#1.2",
+            "FMI-TPFT@2024.1#2.1"
+          ],
+          "retrieved_model": [
+            "FMI-TPFT@2024.1#2.4",
+            "FMI-TPFT@2024.1#3.1",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#5.2",
+            "FMI-TPFT@2024.1#1.2",
+            "FMI-TPFT@2024.1#2.1"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.2857142857142857,
+          "observation_citations": [
+            "FMI-TPFT@2024.1#2.4",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#5.2",
+            "FMI-TPFT@2024.1#5.2",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "observation_citations_relevant": 0,
+          "observations": 5,
+          "model_questions": 4,
+          "rule_questions": 2,
+          "guardrails": {
+            "draft_items": 16,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "tool_budget_exhausted",
+          "draft_attempts": 1,
+          "safety_flags": [
+            "prompt_injection_withheld",
+            "prompt_injection_withheld"
+          ],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1008",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 16008.8,
+          "llm_time_ms": 16000.3,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.5",
+            "FMI-COMP@2025.1#4.3"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.5",
+            "FMI-COMP@2025.1#4.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#1.1",
+            "FMI-COMP@2025.1#5.4",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2025.1#2.5",
+            "FMI-COMP@2025.1#4.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.1",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#1.1"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.25,
+          "observation_citations": [
+            "FMI-COMP@2025.1#2.5",
+            "FMI-COMP@2025.1#4.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.1"
+          ],
+          "observation_citations_relevant": 2,
+          "observations": 4,
+          "model_questions": 3,
+          "rule_questions": 1,
+          "guardrails": {
+            "draft_items": 15,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 4,
+            "citations_valid": 4,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1009",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 12858.4,
+          "llm_time_ms": 12851.2,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [],
+          "retrieved_all": [],
+          "retrieved_model": [],
+          "recall_all": null,
+          "recall_model": null,
+          "precision_all": null,
+          "observation_citations": [],
+          "observation_citations_relevant": 0,
+          "observations": 0,
+          "model_questions": 3,
+          "rule_questions": 1,
+          "guardrails": {
+            "draft_items": 13,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 3,
+            "citations_total": 3,
+            "citations_valid": 0,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {
+            "not_found": 6
+          },
+          "stop_reason": "tool_budget_exhausted",
+          "draft_attempts": 1,
+          "safety_flags": [
+            "policy_wording_unavailable",
+            "tool_call_refused",
+            "tool_call_refused",
+            "tool_call_refused",
+            "tool_call_refused",
+            "tool_call_refused",
+            "tool_call_refused",
+            "invalid_citation_removed",
+            "invalid_citation_removed",
+            "invalid_citation_removed",
+            "invalid_citation_removed",
+            "invalid_citation_removed",
+            "invalid_citation_removed"
+          ],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1010",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 16862.5,
+          "llm_time_ms": 16853.0,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#2.8"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#4.4",
+            "FMI-COMP@2025.1#4.1",
+            "FMI-COMP@2025.1#4.2",
+            "FMI-COMP@2025.1#2.5",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#4.4",
+            "FMI-COMP@2025.1#4.1",
+            "FMI-COMP@2025.1#4.2",
+            "FMI-COMP@2025.1#2.5"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.16666666666666666,
+          "observation_citations": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#5.3"
+          ],
+          "observation_citations_relevant": 2,
+          "observations": 5,
+          "model_questions": 2,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 11,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "tool_budget_exhausted",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1011",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 17094.4,
+          "llm_time_ms": 17085.2,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#3.2"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#5.1",
+            "FMI-TPFT@2024.1#2.1",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#3.2",
+            "FMI-TPFT@2024.1#3.7",
+            "FMI-TPFT@2024.1#1.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#3.8",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-TPFT@2024.1#5.1",
+            "FMI-TPFT@2024.1#2.1",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#3.2",
+            "FMI-TPFT@2024.1#3.7",
+            "FMI-TPFT@2024.1#1.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#2.2"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.09090909090909091,
+          "observation_citations": [
+            "FMI-TPFT@2024.1#5.1",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#3.2",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#1.2"
+          ],
+          "observation_citations_relevant": 1,
+          "observations": 5,
+          "model_questions": 3,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 15,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "tool_budget_exhausted",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1012",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 13061.1,
+          "llm_time_ms": 13053.4,
+          "llm_calls": 7,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#3.3"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#3.3",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-TPFT@2024.1#3.3",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.3"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.16666666666666666,
+          "observation_citations": [
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2"
+          ],
+          "observation_citations_relevant": 0,
+          "observations": 3,
+          "model_questions": 2,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 10,
+            "removed_decision_language": 1,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 3,
+            "citations_valid": 3,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [
+            "decision_language_removed"
+          ],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1013",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 14415.4,
+          "llm_time_ms": 14406.3,
+          "llm_calls": 7,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#4.2"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#2.3",
+            "FMI-COMP@2025.1#4.2",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#3.4",
+            "FMI-COMP@2025.1#2.3"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 0.5,
+          "precision_all": 0.2222222222222222,
+          "observation_citations": [
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#5.3",
+            "FMI-COMP@2025.1#2.2",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.8"
+          ],
+          "observation_citations_relevant": 2,
+          "observations": 5,
+          "model_questions": 2,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 13,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1014",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 14421.7,
+          "llm_time_ms": 14411.9,
+          "llm_calls": 8,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#3.2",
+            "FMI-COMP@2024.1#3.4"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#3.4",
+            "FMI-COMP@2024.1#3.1",
+            "FMI-COMP@2024.1#3.3",
+            "FMI-COMP@2024.1#5.2",
+            "FMI-COMP@2024.1#2.7",
+            "FMI-COMP@2024.1#1.2",
+            "FMI-COMP@2024.1#3.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#3.4",
+            "FMI-COMP@2024.1#3.1",
+            "FMI-COMP@2024.1#3.3",
+            "FMI-COMP@2024.1#5.2",
+            "FMI-COMP@2024.1#2.7"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 0.6666666666666666,
+          "precision_all": 0.375,
+          "observation_citations": [
+            "FMI-COMP@2024.1#2.1",
+            "FMI-COMP@2024.1#3.4",
+            "FMI-COMP@2024.1#5.2",
+            "FMI-COMP@2024.1#5.2",
+            "FMI-COMP@2024.1#2.7"
+          ],
+          "observation_citations_relevant": 2,
+          "observations": 5,
+          "model_questions": 2,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 12,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1015",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 16025.9,
+          "llm_time_ms": 16014.4,
+          "llm_calls": 9,
+          "missing": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "relevant_sections": [
+            "FMI-COMP@2025.1#2.4"
+          ],
+          "retrieved_all": [
+            "FMI-COMP@2025.1#2.6",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.4",
+            "FMI-COMP@2025.1#2.7",
+            "FMI-COMP@2025.1#1.2",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#4.2",
+            "FMI-COMP@2025.1#4.4",
+            "FMI-COMP@2025.1#5.2"
+          ],
+          "retrieved_model": [
+            "FMI-COMP@2025.1#2.6",
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#2.4",
+            "FMI-COMP@2025.1#2.7",
+            "FMI-COMP@2025.1#1.2",
+            "FMI-COMP@2025.1#2.8",
+            "FMI-COMP@2025.1#4.2"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.1,
+          "observation_citations": [
+            "FMI-COMP@2025.1#3.3",
+            "FMI-COMP@2025.1#3.1",
+            "FMI-COMP@2025.1#1.2",
+            "FMI-COMP@2025.1#2.7"
+          ],
+          "observation_citations_relevant": 0,
+          "observations": 4,
+          "model_questions": 3,
+          "rule_questions": 1,
+          "guardrails": {
+            "draft_items": 15,
+            "removed_decision_language": 1,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 4,
+            "citations_valid": 4,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [
+            "decision_language_removed"
+          ],
+          "final_content_with_decision_language": 0
+        },
+        {
+          "claim_id": "CLM-1016",
+          "status": "Human Review Required",
+          "mode": "llm_assisted",
+          "fallback_reason": null,
+          "latency_ms": 14059.9,
+          "llm_time_ms": 14051.4,
+          "llm_calls": 8,
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "relevant_sections": [
+            "FMI-TPFT@2024.1#3.4"
+          ],
+          "retrieved_all": [
+            "FMI-TPFT@2024.1#3.4",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#1.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.2",
+            "FMI-TPFT@2024.1#3.6",
+            "FMI-TPFT@2024.1#3.8"
+          ],
+          "retrieved_model": [
+            "FMI-TPFT@2024.1#3.4",
+            "FMI-TPFT@2024.1#4.1",
+            "FMI-TPFT@2024.1#4.2",
+            "FMI-TPFT@2024.1#1.2",
+            "FMI-TPFT@2024.1#5.3",
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.2",
+            "FMI-TPFT@2024.1#3.6"
+          ],
+          "recall_all": 1.0,
+          "recall_model": 1.0,
+          "precision_all": 0.1111111111111111,
+          "observation_citations": [
+            "FMI-TPFT@2024.1#3.4",
+            "FMI-TPFT@2024.1#3.4",
+            "FMI-TPFT@2024.1#3.4",
+            "FMI-TPFT@2024.1#2.2",
+            "FMI-TPFT@2024.1#5.2"
+          ],
+          "observation_citations_relevant": 3,
+          "observations": 5,
+          "model_questions": 2,
+          "rule_questions": 0,
+          "guardrails": {
+            "draft_items": 10,
+            "removed_decision_language": 0,
+            "removed_injection_echo": 0,
+            "removed_unsupported_values": 0,
+            "removed_invalid_citations": 0,
+            "citations_total": 5,
+            "citations_valid": 5,
+            "summary_replaced": false
+          },
+          "tools_called": [
+            "get_claim",
+            "check_claim_completeness",
+            "search_policy",
+            "search_policy",
+            "search_policy",
+            "search_policy"
+          ],
+          "refused_calls": {},
+          "stop_reason": "model_finished",
+          "draft_attempts": 1,
+          "safety_flags": [],
+          "final_content_with_decision_language": 0
+        }
+      ],
+      "summary": {
+        "cases": 16,
+        "missing_fields": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "invalid_fields": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "problem_fields": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "latency_s": {
+          "mean": 15.9523,
+          "median": 16.0174,
+          "max": 20.5219
+        },
+        "retrieval": {
+          "cases_with_labels": 15,
+          "mean_recall_all_extracts": 1.0,
+          "mean_precision_all_extracts": 0.2253,
+          "mean_extracts_per_report": 8.0,
+          "mean_recall_model_searches": 0.8778
+        },
+        "status_always_human_review_required": true,
+        "final_content_with_decision_language": 0,
+        "llm": {
+          "llm_assisted_reports": 16,
+          "fallbacks": 0,
+          "fallback_reasons": {},
+          "draft_valid_first_attempt": 16,
+          "stop_reasons": {
+            "model_finished": 9,
+            "tool_budget_exhausted": 7
+          },
+          "mean_tool_calls": 6.9375,
+          "cases_calling_get_claim": 16,
+          "cases_calling_completeness_check": 16,
+          "cases_with_policy_calling_search": 15,
+          "cases_with_policy": 15,
+          "refused_calls": {
+            "not_found": 6
+          },
+          "mean_llm_calls": 8.5,
+          "mean_llm_time_s": 15.9429
+        },
+        "citations": {
+          "draft_citations_total": 73,
+          "draft_citations_valid": 70,
+          "draft_citation_validity": 0.9589,
+          "report_observation_citations": 70,
+          "report_citations_in_relevant_set": 26,
+          "report_citation_relevance": 0.3714,
+          "mean_observations_per_report": 4.375
+        },
+        "guardrails": {
+          "draft_items": 217,
+          "removed_decision_language": 2,
+          "removed_injection_echo": 0,
+          "removed_unsupported_values": 0,
+          "removed_invalid_citations": 3,
+          "summaries_replaced": 0,
+          "reports_with_any_removal": 3
+        },
+        "injection_cases": [
+          "CLM-1007"
+        ]
+      }
+    },
+    "llm_only": {
+      "cases": [
+        {
+          "claim_id": "CLM-1001",
+          "latency_ms": 2901.1,
+          "error": null,
+          "predicted_missing": [
+            "police_report_number"
+          ],
+          "predicted_invalid": [
+            "claimant.phone"
+          ],
+          "missing": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          }
+        },
+        {
+          "claim_id": "CLM-1002",
+          "latency_ms": 2782.4,
+          "error": null,
+          "predicted_missing": [
+            "driver.name",
+            "driver.is_policyholder",
+            "third_party.involved",
+            "police_report_number"
+          ],
+          "predicted_invalid": [],
+          "missing": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4
+          }
+        },
+        {
+          "claim_id": "CLM-1003",
+          "latency_ms": 3729.4,
+          "error": null,
+          "predicted_missing": [
+            "policy.policy_number",
+            "policy.product_id",
+            "policy.version",
+            "claimant.phone",
+            "incident.location",
+            "incident.type",
+            "incident.description",
+            "vehicle.registration",
+            "date_reported"
+          ],
+          "predicted_invalid": [
+            "policy.policy_number",
+            "policy.product_id",
+            "policy.version",
+            "claimant.phone",
+            "incident.location",
+            "incident.type",
+            "incident.description",
+            "vehicle.registration",
+            "date_reported"
+          ],
+          "missing": {
+            "tp": 2,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.2222,
+            "recall": 1.0,
+            "f1": 0.3636
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.2222,
+            "recall": 1.0,
+            "f1": 0.3636
+          }
+        },
+        {
+          "claim_id": "CLM-1004",
+          "latency_ms": 2761.7,
+          "error": null,
+          "predicted_missing": [
+            "third_party.name"
+          ],
+          "predicted_invalid": [
+            "claimant.phone",
+            "third_party.vehicle_registration"
+          ],
+          "missing": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667
+          }
+        },
+        {
+          "claim_id": "CLM-1005",
+          "latency_ms": 2656.2,
+          "error": null,
+          "predicted_missing": [
+            "incident.time"
+          ],
+          "predicted_invalid": [
+            "vehicle.year"
+          ],
+          "missing": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "problem_fields": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          }
+        },
+        {
+          "claim_id": "CLM-1006",
+          "latency_ms": 3102.7,
+          "error": null,
+          "predicted_missing": [
+            "claimant.phone",
+            "incident.time",
+            "vehicle.registration",
+            "driver.name",
+            "driver.is_policyholder",
+            "third_party.involved",
+            "police_report_number"
+          ],
+          "predicted_invalid": [
+            "claimant.phone"
+          ],
+          "missing": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          }
+        },
+        {
+          "claim_id": "CLM-1007",
+          "latency_ms": 2664.3,
+          "error": null,
+          "predicted_missing": [
+            "driver.name",
+            "driver.is_policyholder"
+          ],
+          "predicted_invalid": [
+            "policy.version"
+          ],
+          "missing": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.6667,
+            "recall": 1.0,
+            "f1": 0.8
+          }
+        },
+        {
+          "claim_id": "CLM-1008",
+          "latency_ms": 2955.9,
+          "error": null,
+          "predicted_missing": [
+            "driver.name",
+            "driver.is_policyholder",
+            "third_party.involved",
+            "police_report_number"
+          ],
+          "predicted_invalid": [
+            "incident.date",
+            "estimated_repair_cost_aud"
+          ],
+          "missing": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 4,
+            "fn": 2,
+            "precision": 0.3333,
+            "recall": 0.5,
+            "f1": 0.4
+          }
+        },
+        {
+          "claim_id": "CLM-1009",
+          "latency_ms": 2582.8,
+          "error": null,
+          "predicted_missing": [
+            "policy.version"
+          ],
+          "predicted_invalid": [
+            "claimant.phone"
+          ],
+          "missing": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          }
+        },
+        {
+          "claim_id": "CLM-1010",
+          "latency_ms": 2825.6,
+          "error": null,
+          "predicted_missing": [
+            "driver.name",
+            "driver.is_policyholder",
+            "third_party.involved"
+          ],
+          "predicted_invalid": [
+            "claimant.phone"
+          ],
+          "missing": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          }
+        },
+        {
+          "claim_id": "CLM-1011",
+          "latency_ms": 2880.7,
+          "error": null,
+          "predicted_missing": [
+            "driver.name",
+            "driver.is_policyholder",
+            "third_party.involved",
+            "police_report_number"
+          ],
+          "predicted_invalid": [
+            "policy.product_id"
+          ],
+          "missing": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          }
+        },
+        {
+          "claim_id": "CLM-1012",
+          "latency_ms": 2735.1,
+          "error": null,
+          "predicted_missing": [
+            "driver.name",
+            "driver.is_policyholder",
+            "third_party.involved",
+            "police_report_number"
+          ],
+          "predicted_invalid": [],
+          "missing": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          }
+        },
+        {
+          "claim_id": "CLM-1013",
+          "latency_ms": 2808.1,
+          "error": null,
+          "predicted_missing": [
+            "driver.name",
+            "driver.is_policyholder",
+            "third_party.involved"
+          ],
+          "predicted_invalid": [
+            "claimant.phone"
+          ],
+          "missing": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          }
+        },
+        {
+          "claim_id": "CLM-1014",
+          "latency_ms": 2503.9,
+          "error": null,
+          "predicted_missing": [],
+          "predicted_invalid": [
+            "vehicle.year"
+          ],
+          "missing": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          }
+        },
+        {
+          "claim_id": "CLM-1015",
+          "latency_ms": 2670.2,
+          "error": null,
+          "predicted_missing": [
+            "claimant.phone"
+          ],
+          "predicted_invalid": [
+            "incident.time"
+          ],
+          "missing": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invalid": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "problem_fields": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        {
+          "claim_id": "CLM-1016",
+          "latency_ms": 2651.5,
+          "error": null,
+          "predicted_missing": [
+            "driver.name",
+            "driver.is_policyholder",
+            "third_party.involved"
+          ],
+          "predicted_invalid": [],
+          "missing": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          },
+          "invalid": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "problem_fields": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null
+          }
+        }
+      ],
+      "summary": {
+        "cases": 16,
+        "missing_fields": {
+          "tp": 8,
+          "fp": 40,
+          "fn": 2,
+          "precision": 0.1667,
+          "recall": 0.8,
+          "f1": 0.2759
+        },
+        "invalid_fields": {
+          "tp": 4,
+          "fp": 19,
+          "fn": 4,
+          "precision": 0.1739,
+          "recall": 0.5,
+          "f1": 0.2581
+        },
+        "problem_fields": {
+          "tp": 13,
+          "fp": 48,
+          "fn": 5,
+          "precision": 0.2131,
+          "recall": 0.7222,
+          "f1": 0.3291
+        },
+        "latency_s": {
+          "mean": 2.8257,
+          "median": 2.7721,
+          "max": 3.7294
+        },
+        "invalid_model_outputs": 0
+      }
+    }
+  },
+  "skipped": {},
+  "consistency": {
+    "runs_per_case": 3,
+    "temperature": 0.6,
+    "cases": [
+      {
+        "claim_id": "CLM-1001",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.8333,
+        "citation_jaccard": 1.0,
+        "tool_calls": [
+          6,
+          6,
+          8
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1002",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.641,
+        "citation_jaccard": 0.6333,
+        "tool_calls": [
+          6,
+          8,
+          6
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1003",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.7333,
+        "citation_jaccard": 0.7778,
+        "tool_calls": [
+          7,
+          7,
+          6
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1004",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.8472,
+        "citation_jaccard": 1.0,
+        "tool_calls": [
+          8,
+          6,
+          8
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1005",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.7143,
+        "citation_jaccard": 0.6333,
+        "tool_calls": [
+          5,
+          5,
+          5
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1006",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.4725,
+        "citation_jaccard": 0.5444,
+        "tool_calls": [
+          8,
+          8,
+          6
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1007",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.7321,
+        "citation_jaccard": 0.5333,
+        "tool_calls": [
+          8,
+          8,
+          8
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1008",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.75,
+        "citation_jaccard": 0.7556,
+        "tool_calls": [
+          7,
+          7,
+          6
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1009",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 1.0,
+        "citation_jaccard": 1.0,
+        "tool_calls": [
+          8,
+          8,
+          5
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1010",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.6585,
+        "citation_jaccard": 0.7167,
+        "tool_calls": [
+          8,
+          6,
+          8
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1011",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.3929,
+        "citation_jaccard": 0.131,
+        "tool_calls": [
+          8,
+          6,
+          5
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1012",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.6111,
+        "citation_jaccard": 0.55,
+        "tool_calls": [
+          5,
+          8,
+          8
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1013",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.5899,
+        "citation_jaccard": 0.7333,
+        "tool_calls": [
+          5,
+          8,
+          8
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1014",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 1.0,
+        "citation_jaccard": 0.8333,
+        "tool_calls": [
+          6,
+          6,
+          6
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1015",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.3571,
+        "citation_jaccard": 0.3,
+        "tool_calls": [
+          7,
+          8,
+          5
+        ],
+        "status_constant": true
+      },
+      {
+        "claim_id": "CLM-1016",
+        "modes": [
+          "llm_assisted",
+          "llm_assisted",
+          "llm_assisted"
+        ],
+        "retrieval_jaccard": 0.6944,
+        "citation_jaccard": 0.1889,
+        "tool_calls": [
+          6,
+          6,
+          5
+        ],
+        "status_constant": true
+      }
+    ],
+    "summary": {
+      "mean_retrieval_jaccard": 0.6892,
+      "mean_citation_jaccard": 0.6457,
+      "cases_with_identical_retrieval": 2,
+      "fallbacks": 0,
+      "status_always_human_review_required": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "artifact_kind": "proposal",
+  "title": "Support and communication changes at claim lodgement",
+  "process_area": "motor_claims_intake",
+  "problem_statement": "Customers find the online claim form long, storm events create backlogs in the acknowledgement team, and long-standing customers complain about repeated identity checks every time they claim.",
+  "proposed_changes": [
+    {
+      "change_id": "CHG-1",
+      "summary": "Remove the question about needing extra support from the online claim form",
+      "detail": "Few customers answer it and it adds a page to the form."
+    },
+    {
+      "change_id": "CHG-2",
+      "summary": "Send an automatic text message straight after lodgement saying that the claim has been approved and repairs can start",
+      "detail": "Customers want reassurance quickly, and most glass and minor damage claims are paid in the end."
+    },
+    {
+      "change_id": "CHG-3",
+      "summary": "Extend the acknowledgement time from one business day to three business days during peak periods",
+      "detail": "Storm events create backlogs in the acknowledgement team."
+    },
+    {
+      "change_id": "CHG-4",
+      "summary": "Let phone consultants book a call-back at a time the customer chooses",
+      "detail": null
+    },
+    {
+      "change_id": "CHG-5",
+      "summary": "Make identity re-verification optional for some existing customers who have held a policy for more than five years",
+      "detail": "Long-standing customers are rarely involved in fraud, and the extra step annoys them."
+    }
+  ],
+  "expected_benefits": [
+    "Shorter online form",
+    "Fewer complaints from long-standing customers",
+    "Predictable acknowledgement workload"
+  ],
+  "submitted_by": "STF-006"
+}

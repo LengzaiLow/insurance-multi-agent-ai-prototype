@@ -1,0 +1,6 @@
+# Hash-pinned data: the knowledge corpus hash, the proposal hashes and the M7 evaluation manifest and references
+# are SHA-256 of the exact file bytes, so these files are always checked out with LF line endings, on every
+# platform (Git for Windows defaults to core.autocrlf=true). Every file is already stored with LF.
+data/evaluation/** text eol=lf
+data/knowledge/** text eol=lf
+data/proposals/** text eol=lf

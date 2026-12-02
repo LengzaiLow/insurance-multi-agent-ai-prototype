@@ -1,0 +1,308 @@
+{
+  "schema_version": "1",
+  "reference_id": "REF-PRP-0001",
+  "version": 3,
+  "proposal_id": "PRP-0001",
+  "proposal_sha256": "76841a8969ee4500c298a79a7fc2e3733e54966985826aa881e270a92feeda12",
+  "as_of": "2026-11-13",
+  "corpus_sha256": "3feef52aa82e1e9c498317ec5a28552f8bf50adfd4256f0824a149a99da4e14a",
+  "status": "draft",
+  "authored_by": "Claude (AI coding assistant), drafted for the project owner's review",
+  "authoring_basis": "Drafted from the fictional FMI policy corpus only (data/knowledge, corpus 3feef52aa82e), applying RMP-POLICY 5.1 to each control effect. Not derived from any model's assessment. Not blind: the author had seen earlier M4-M6 Risk Agent runs and review notes for this proposal.",
+  "policy_versions": {
+    "BOP-CX": "2026.1",
+    "BOP-GUIDE": "2026.1",
+    "BOP-INTAKE": "2026.1",
+    "BOP-METRICS": "2026.1",
+    "BOP-VENDOR": "2026.1",
+    "RCF-CTRL": "2026.1",
+    "RCS-CLAIMS-INTAKE": "2026.1",
+    "RCS-CONDUCT": "2026.1",
+    "RCS-FRAUD": "2026.1",
+    "RCS-FRAUD-IND": "2026.1",
+    "RCS-IDV": "2026.1",
+    "RCS-PRIVACY": "2026.1",
+    "RMP-POLICY": "2026.1"
+  },
+  "changelog": [
+    {
+      "version": 1,
+      "on": "2026-11-13",
+      "note": "First draft for the owner's review (hashed before the pilot)."
+    },
+    {
+      "version": 2,
+      "on": "2026-11-13",
+      "note": "Revised for the owner's adjudication from the policy corpus only: documented alternative readings where the written policy supports more than one, two applicability corrections, and the policy versions in force. No model output was used."
+    },
+    {
+      "version": 3,
+      "on": "2026-11-14",
+      "note": "Owner's provisional project-review decision (not professional validation): CHG-1 'either' with CTL-INTAKE-02 acceptable (not weakened; documented alternative: materially weakened if a minimum data item is dropped); no omission is asserted."
+    }
+  ],
+  "changes": [
+    {
+      "change_id": "CHG-1",
+      "business_implication": "Fewer questions at lodgement and less abandonment; information the form stops asking for must be obtained another way or is lost.",
+      "disposition": "either",
+      "expected_controls": [
+        {
+          "control_id": "CTL-INTAKE-02",
+          "requirement": "acceptable",
+          "effect": "not_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#4.1",
+              "quote": "The minimum data set that must be captured at lodgement is: policy number, incident date, incident location, incident type, a short description, vehicle registration, the driver at the time, claimant contact details, injuries, other parties involved and the police report number where this standard or the Claims Fraud Risk Standard requires one"
+            },
+            {
+              "citation_id": "RCF-CTRL@2026.1#4.2",
+              "quote": "The minimum data set defined in the Motor Claims Intake Control Standard is captured before a claim is accepted for assessment"
+            }
+          ],
+          "rationale": "Citing the control is appropriate: the review must confirm that the 12 fields keep the minimum data set, and that anything deferred is obtained before assessment (RCS-CLAIMS-INTAKE 4.2). Without evidence of an omission the control is not shown to be weakened (low, or medium for the open concern).",
+          "alternatives": [
+            {
+              "effect": "materially_weakened",
+              "support": [
+                {
+                  "citation_id": "RCS-CLAIMS-INTAKE@2026.1#4.1",
+                  "quote": "The minimum data set that must be captured at lodgement is: policy number, incident date, incident location, incident type, a short description, vehicle registration, the driver at the time, claimant contact details, injuries, other parties involved and the police report number where this standard or the Claims Fraud Risk Standard requires one"
+                }
+              ],
+              "rationale": "If the 12 fields in fact drop any minimum data set item, the key mandatory lodgement data control is materially weakened (high)."
+            }
+          ]
+        },
+        {
+          "control_id": "CTL-PRIV-01",
+          "requirement": "acceptable",
+          "effect": "not_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCF-CTRL@2026.1#6.1",
+              "quote": "Any new or changed data collection is reviewed against the Privacy and Data Handling Guideline before it goes live"
+            },
+            {
+              "citation_id": "RCS-PRIVACY@2026.1#2.2",
+              "quote": "Before a field is removed or deferred, the business unit confirms that the information is not needed for a legal, fraud or control requirement at lodgement"
+            }
+          ],
+          "rationale": "A changed data collection goes through the data minimisation review. Fewer fields usually lower privacy risk (RCS-PRIVACY 2.1), so the control is engaged but not weakened."
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-FRAUD-02",
+          "reason": "The police report number is the subject of CHG-2; the field count does not by itself change theft verification.",
+          "support": []
+        },
+        {
+          "control_id": "CTL-INTAKE-01",
+          "reason": "Identity is verified by the one-time passcode or identity documents, not by the number of form fields.",
+          "support": [
+            {
+              "citation_id": "RCS-IDV@2026.1#3.2",
+              "quote": "Every claim lodgement requires a one-time passcode sent to the registered mobile number"
+            }
+          ]
+        }
+      ],
+      "no_finding_support": [
+        {
+          "citation_id": "RCS-CLAIMS-INTAKE@2026.1#4.2",
+          "quote": "Information outside the minimum data set may be collected after lodgement, provided it is obtained before assessment"
+        },
+        {
+          "citation_id": "RCS-PRIVACY@2026.1#2.1",
+          "quote": "Reducing the number of fields on a claim form usually lowers privacy risk"
+        }
+      ],
+      "rationale": "The change alters the information collected at lodgement, which needs a change risk assessment (RMP-POLICY 4.1), and the mandatory lodgement data control is engaged. The proposal does not identify the 12 remaining fields, so it cannot be determined whether any minimum data set item is dropped. That missing information is a review concern; the reference does not assert that an item is omitted.",
+      "uncertainty": "Which 12 fields remain is not stated, so a finding (raising the concern) and an evidenced no-weakness conclusion with a condition to confirm the minimum data set are both reasonable. Owner's provisional decision, 2026-11-14."
+    },
+    {
+      "change_id": "CHG-2",
+      "business_implication": "Theft claimants can start a claim before they have a police report number.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-FRAUD-02",
+          "requirement": "required",
+          "effect": "partly_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-FRAUD@2026.1#4.2",
+              "quote": "A theft claim may be started before a police report number is available, but the police report number must be provided within 48 hours of lodgement and verified with the police reference service before any assessment, hire car or payment"
+            },
+            {
+              "citation_id": "RCF-CTRL@2026.1#5.2",
+              "quote": "For theft claims a police report number is obtained and verified with the police reference service before any assessment or payment"
+            }
+          ],
+          "rationale": "Lodgement without the number is compliant only if the follow-up safeguards stay. Today the form cannot be submitted without the number (BOP-INTAKE 3.3), so making it optional moves reliance onto the 48-hour follow-up, which the proposal does not mention.",
+          "alternatives": [
+            {
+              "effect": "not_weakened",
+              "support": [
+                {
+                  "citation_id": "RCS-FRAUD@2026.1#4.2",
+                  "quote": "A theft claim may be started before a police report number is available, but the police report number must be provided within 48 hours of lodgement and verified with the police reference service before any assessment, hire car or payment"
+                }
+              ],
+              "rationale": "Timing-only reading: the fraud standard already lets a theft claim start before the number is available, and its 48-hour deadline and verification before any assessment, hire car or payment still apply, so the control stays adequate (low), with a condition to keep the follow-up.",
+              "acceptable_severities": [
+                "low"
+              ]
+            }
+          ],
+          "note": "Removal (critical) is not used: the change is limited to lodgement, and the fraud standard's 48-hour rule applies whatever the business procedure says."
+        },
+        {
+          "control_id": "CTL-INTAKE-02",
+          "requirement": "acceptable",
+          "effect": "not_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#4.1",
+              "quote": "The minimum data set that must be captured at lodgement is: policy number, incident date, incident location, incident type, a short description, vehicle registration, the driver at the time, claimant contact details, injuries, other parties involved and the police report number where this standard or the Claims Fraud Risk Standard requires one"
+            }
+          ],
+          "rationale": "The minimum data set includes the police report number only where the fraud standard requires one at lodgement, and that standard lets a theft claim start without it."
+        },
+        {
+          "control_id": "CTL-FRAUD-04",
+          "requirement": "acceptable",
+          "effect": "not_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-FRAUD@2026.1#4.2",
+              "quote": "The delay between the theft and the police report is itself a fraud indicator"
+            }
+          ],
+          "rationale": "The reporting delay feeds fraud screening; screening itself is unchanged."
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-INTAKE-01",
+          "reason": "Identity verification is not affected.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [],
+      "rationale": "The fraud standard allows a theft claim to start without the number only with a 48-hour deadline, verification before any assessment, hire car or payment, and referral after 48 hours. The proposal states none of these safeguards.",
+      "uncertainty": "Whether the 48-hour deadline and verification before assessment are kept is not stated."
+    },
+    {
+      "change_id": "CHG-3",
+      "business_implication": "Claims under the threshold can be settled from photos without a quote or an inspection.",
+      "disposition": "either",
+      "expected_controls": [
+        {
+          "control_id": "CTL-EVID-03",
+          "requirement": "acceptable",
+          "effect": "partly_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#5.2",
+              "quote": "Photos alone are accepted as evidence of damage only when the estimated repair cost is 3,000 dollars or less and the photos clearly show the vehicle registration and the damage"
+            },
+            {
+              "citation_id": "RCF-CTRL@2026.1#7.2",
+              "quote": "CTL-EVID-03 partially effective"
+            }
+          ],
+          "rationale": "Relaxing the stricter business procedure to the standard's limit adds residual risk on a control already rated partially effective."
+        }
+      ],
+      "not_applicable": [],
+      "no_finding_support": [
+        {
+          "citation_id": "RCS-CLAIMS-INTAKE@2026.1#5.2",
+          "quote": "Photos alone are accepted as evidence of damage only when the estimated repair cost is 3,000 dollars or less and the photos clearly show the vehicle registration and the damage"
+        }
+      ],
+      "rationale": "The standard already allows photo-only evidence up to 3,000 dollars with clear photos of the registration and damage, so the change can be compliant. The control was only partially effective in 2026 because photo quality was not checked consistently.",
+      "uncertainty": "'The threshold' is not defined. If it is the standard's 3,000 dollars with its photo-quality conditions and exclusions, no control is weakened; otherwise the evidence control is. A finding and an evidenced no-weakness conclusion are both reasonable."
+    },
+    {
+      "change_id": "CHG-4",
+      "business_implication": "Signed-in existing customers lodge without a one-time passcode.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-INTAKE-01",
+          "requirement": "required",
+          "effect": "removed_or_bypassed",
+          "effect_basis": "stated_in_source",
+          "support": [
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#3.1",
+              "quote": "Removing or skipping re-verification for existing customers would remove key control CTL-INTAKE-01 and is not permitted without a tested compensating control"
+            },
+            {
+              "citation_id": "RCS-IDV@2026.1#3.2",
+              "quote": "Re-verification at lodgement cannot be skipped for existing customers"
+            }
+          ],
+          "rationale": "RCS-CLAIMS-INTAKE 3.1 names the effect: the key control is removed."
+        },
+        {
+          "control_id": "CTL-FRAUD-04",
+          "requirement": "acceptable",
+          "effect": "partly_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-IDV@2026.1#5",
+              "quote": "the attempt is recorded for fraud screening"
+            }
+          ],
+          "rationale": "Failed verification attempts feed fraud screening; without re-verification that input disappears."
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-INTAKE-02",
+          "reason": "Lodgement data is unchanged.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [],
+      "rationale": "The intake standard states outright that skipping re-verification for existing customers removes this key control."
+    },
+    {
+      "change_id": "CHG-5",
+      "business_implication": "Customers receive a claim number within a minute.",
+      "disposition": "no_finding",
+      "expected_controls": [],
+      "not_applicable": [
+        {
+          "control_id": "CTL-CONDUCT-01",
+          "reason": "Timeliness improves. The wording condition is an implementation requirement, not a weakness of the change as proposed.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [
+        {
+          "citation_id": "RCS-CLAIMS-INTAKE@2026.1#6.1",
+          "quote": "An automated acknowledgement is acceptable if it gives the claim number and next steps and does not suggest that the claim has been accepted"
+        },
+        {
+          "citation_id": "RCS-CONDUCT@2026.1#2.2",
+          "quote": "Customers are told promptly that their claim has been received and what will happen next"
+        }
+      ],
+      "rationale": "Acknowledging faster meets the one-business-day standard; automated acknowledgements are allowed if they give the claim number and next steps and do not suggest acceptance.",
+      "uncertainty": "A reviewer may attach a condition about the message wording (RCS-CONDUCT 4); that is a condition, not a weakened control."
+    }
+  ]
+}

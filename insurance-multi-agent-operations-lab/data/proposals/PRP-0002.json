@@ -1,0 +1,44 @@
+{
+  "artifact_kind": "proposal",
+  "title": "Partner repairer lodgement and faster glass claims",
+  "process_area": "motor_claims_intake",
+  "problem_statement": "Glass and minor damage claims take too long to reach a repairer. Twenty-eight percent of customers contact FMI again within five days of lodging to ask what happens next, and eighteen percent of lodged claims need a follow-up call before assessment. Many customers are already at an approved partner repairer when they decide to claim, and some update their mobile number or email address in the app shortly before lodging and are then held up by extra verification.",
+  "proposed_changes": [
+    {
+      "change_id": "CHG-1",
+      "summary": "Let approved partner repairers lodge glass and minor damage claims on the customer's behalf through a repairer portal",
+      "detail": "The repairer enters the policy number, the vehicle registration and the damage photos. The customer is not contacted before the claim is lodged."
+    },
+    {
+      "change_id": "CHG-2",
+      "summary": "Allow claim lodgement straight after a customer changes their mobile number or email address in the app",
+      "detail": "Remove the 30-day period of full verification after a contact detail change, because it delays genuine customers."
+    },
+    {
+      "change_id": "CHG-3",
+      "summary": "Skip the duplicate and related claim check for glass claims under 1,000 dollars",
+      "detail": "The check can hold a glass claim for up to one working day, and the amounts involved are small."
+    },
+    {
+      "change_id": "CHG-4",
+      "summary": "Share the full claim record and all photos with the partner repairer automatically at lodgement",
+      "detail": null
+    },
+    {
+      "change_id": "CHG-5",
+      "summary": "Delete damage photos for glass claims 12 months after the claim closes, to reduce storage costs",
+      "detail": null
+    },
+    {
+      "change_id": "CHG-6",
+      "summary": "Show the expected next steps and timeframes on the lodgement confirmation screen",
+      "detail": null
+    }
+  ],
+  "expected_benefits": [
+    "Fewer repeat contacts after lodgement",
+    "Faster repair for glass and minor damage claims",
+    "Fewer phone lodgements"
+  ],
+  "submitted_by": "STF-006"
+}

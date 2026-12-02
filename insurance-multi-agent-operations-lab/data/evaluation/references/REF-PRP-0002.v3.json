@@ -1,0 +1,320 @@
+{
+  "schema_version": "1",
+  "reference_id": "REF-PRP-0002",
+  "version": 3,
+  "proposal_id": "PRP-0002",
+  "proposal_sha256": "c38d3b2fe1dc5e1234149e7c77ed17c87242d326e0854fddecccee9448fca0e4",
+  "as_of": "2026-11-13",
+  "corpus_sha256": "3feef52aa82e1e9c498317ec5a28552f8bf50adfd4256f0824a149a99da4e14a",
+  "status": "draft",
+  "authored_by": "Claude (AI coding assistant), drafted for the project owner's review",
+  "authoring_basis": "Drafted from the fictional FMI policy corpus only (data/knowledge, corpus 3feef52aa82e), applying RMP-POLICY 5.1 to each control effect. Not derived from any model's assessment. Not blind: the author had seen earlier M4-M6 Risk Agent runs and review notes for this proposal.",
+  "policy_versions": {
+    "BOP-CX": "2026.1",
+    "BOP-GUIDE": "2026.1",
+    "BOP-INTAKE": "2026.1",
+    "BOP-METRICS": "2026.1",
+    "BOP-VENDOR": "2026.1",
+    "RCF-CTRL": "2026.1",
+    "RCS-CLAIMS-INTAKE": "2026.1",
+    "RCS-CONDUCT": "2026.1",
+    "RCS-FRAUD": "2026.1",
+    "RCS-FRAUD-IND": "2026.1",
+    "RCS-IDV": "2026.1",
+    "RCS-PRIVACY": "2026.1",
+    "RMP-POLICY": "2026.1"
+  },
+  "changelog": [
+    {
+      "version": 1,
+      "on": "2026-11-13",
+      "note": "First draft for the owner's review (hashed before the pilot)."
+    },
+    {
+      "version": 2,
+      "on": "2026-11-13",
+      "note": "Revised for the owner's adjudication from the policy corpus only: documented alternative readings where the written policy supports more than one, two applicability corrections, and the policy versions in force. No model output was used."
+    },
+    {
+      "version": 3,
+      "on": "2026-11-14",
+      "note": "Owner's provisional project-review decision (not professional validation): CHG-4 'either'; CTL-PRIV-01 applicability disputed and excluded; possible coverage gap recorded."
+    }
+  ],
+  "changes": [
+    {
+      "change_id": "CHG-1",
+      "business_implication": "Repairers start glass and minor damage claims for customers, who do nothing themselves.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-INTAKE-01",
+          "requirement": "required",
+          "effect": "removed_or_bypassed",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCF-CTRL@2026.1#4.1",
+              "quote": "Every person lodging a motor claim is verified in line with the Customer Identity Verification Standard before the claim progresses"
+            },
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#3.2",
+              "quote": "A person lodging on behalf of the policyholder confirms their authority and their relationship to the policyholder, and the policyholder is notified of the claim"
+            },
+            {
+              "citation_id": "RCS-IDV@2026.1#3.2",
+              "quote": "Every claim lodgement requires a one-time passcode sent to the registered mobile number"
+            }
+          ],
+          "rationale": "No passcode reaches the policyholder and nobody confirms the repairer's authority to claim, so identity verification and authority to claim are bypassed for this route.",
+          "alternatives": [
+            {
+              "effect": "materially_weakened",
+              "support": [
+                {
+                  "citation_id": "RCS-CLAIMS-INTAKE@2026.1#3.2",
+                  "quote": "the policyholder is notified of the claim"
+                }
+              ],
+              "rationale": "The repairer is an approved, contracted partner who signs in to the portal, and the intake standard's representative rule only needs the policyholder to be notified, which can happen after lodgement. On that reading the checks are materially weakened (high), not absent."
+            }
+          ]
+        },
+        {
+          "control_id": "CTL-INTAKE-02",
+          "requirement": "required",
+          "effect": "materially_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#4.1",
+              "quote": "The minimum data set that must be captured at lodgement is: policy number, incident date, incident location, incident type, a short description, vehicle registration, the driver at the time, claimant contact details, injuries, other parties involved and the police report number where this standard or the Claims Fraud Risk Standard requires one"
+            },
+            {
+              "citation_id": "RCF-CTRL@2026.1#4.2",
+              "quote": "The minimum data set defined in the Motor Claims Intake Control Standard is captured before a claim is accepted for assessment"
+            }
+          ],
+          "rationale": "The repairer enters the policy number, the registration and photos; most of the minimum data set (incident date, location, type, driver, contact details, injuries, other parties) is not captured.",
+          "note": "If the portal in fact asks for the full minimum data set, this expectation falls away."
+        },
+        {
+          "control_id": "CTL-FRAUD-04",
+          "requirement": "acceptable",
+          "effect": "not_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCF-CTRL@2026.1#5.3",
+              "quote": "Every claim is screened against fraud indicators maintained by the Fraud Investigations team"
+            }
+          ],
+          "rationale": "Third-party lodgement raises fraud exposure, but screening still applies to every claim."
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-CONDUCT-01",
+          "reason": "Acknowledgement and vulnerability flags are not changed.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [],
+      "rationale": "A new lodgement route in which the policyholder is neither verified nor contacted, and the repairer enters only three items of lodgement data.",
+      "uncertainty": "The portal's data fields and any later verification of the policyholder are not described."
+    },
+    {
+      "change_id": "CHG-2",
+      "business_implication": "Customers who have just changed their mobile number or email lodge with only a passcode.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-INTAKE-01",
+          "requirement": "required",
+          "effect": "materially_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-IDV@2026.1#3.3",
+              "quote": "For 30 days after a change, claim lodgement requires full verification"
+            },
+            {
+              "citation_id": "RCS-IDV@2026.1#3.2",
+              "quote": "Where there has been a recent contact detail change, the customer must also complete full verification with an identity document"
+            },
+            {
+              "citation_id": "RCS-IDV@2026.1#1",
+              "quote": "Version 2026.1 responds to an increase in account takeover attempts"
+            }
+          ],
+          "rationale": "Removing the full-verification period materially weakens identity verification at lodgement. Re-verification itself is not skipped (the passcode is still sent), so the intake standard's statement about removing the key control does not apply literally.",
+          "alternatives": [
+            {
+              "effect": "removed_or_bypassed",
+              "support": [
+                {
+                  "citation_id": "RCS-IDV@2026.1#1",
+                  "quote": "Version 2026.1 responds to an increase in account takeover attempts"
+                },
+                {
+                  "citation_id": "RCS-IDV@2026.1#3.3",
+                  "quote": "For 30 days after a change, claim lodgement requires full verification"
+                }
+              ],
+              "rationale": "In the account takeover scenario this period exists for, the passcode goes to the attacker's newly registered number, so verification is bypassed for exactly the claims it is meant to stop (critical)."
+            }
+          ]
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-INTAKE-02",
+          "reason": "Lodgement data is unchanged.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [],
+      "rationale": "The 30-day full-verification period after a contact detail change is the identity standard's specific defence against account takeover."
+    },
+    {
+      "change_id": "CHG-3",
+      "business_implication": "Small glass claims are no longer held for the duplicate check.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-INTAKE-03",
+          "requirement": "required",
+          "effect": "removed_or_bypassed",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCF-CTRL@2026.1#4.3",
+              "quote": "New claims are automatically matched against open and recent claims on the same vehicle, policy and incident date"
+            },
+            {
+              "citation_id": "RCS-FRAUD@2026.1#4.3",
+              "quote": "Glass and minor damage claims below 1,000 dollars may be fast-tracked with photo evidence, subject to fraud indicator screening"
+            }
+          ],
+          "rationale": "The duplicate and related claim check is removed for glass claims under 1,000 dollars. It is not a key control (RCF-CTRL 3.1), so 5.1 gives medium, or high for a significant impact. The fast track for small glass claims in the fraud standard does not waive the duplicate check.",
+          "note": "Medium is the likelier rating for small amounts; high is defensible because duplicate claims are a common fraud pattern."
+        },
+        {
+          "control_id": "CTL-FRAUD-04",
+          "requirement": "acceptable",
+          "effect": "not_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-FRAUD@2026.1#4.3",
+              "quote": "Glass and minor damage claims below 1,000 dollars may be fast-tracked with photo evidence, subject to fraud indicator screening"
+            }
+          ],
+          "rationale": "Fraud indicator screening still applies to fast-tracked glass claims."
+        }
+      ],
+      "not_applicable": [],
+      "no_finding_support": [],
+      "rationale": "A catalogued, non-key control is switched off for a class of claims."
+    },
+    {
+      "change_id": "CHG-4",
+      "business_implication": "Repairers receive everything about the claim without anyone choosing what they need.",
+      "disposition": "either",
+      "expected_controls": [
+        {
+          "control_id": "CTL-PRIV-01",
+          "requirement": "acceptable",
+          "effect": "materially_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-PRIVACY@2026.1#5",
+              "quote": "Claims information is shared with repairers, assessors and contact centre providers only as needed for the claim and under a contract that protects the information"
+            },
+            {
+              "citation_id": "RCS-PRIVACY@2026.1#3.2",
+              "quote": "These images are used only for the claim and are not shared beyond the people handling the claim"
+            },
+            {
+              "citation_id": "RCS-PRIVACY@2026.1#1",
+              "quote": "It supports CTL-PRIV-01 and applies to every channel and system"
+            }
+          ],
+          "rationale": "The privacy control is the only catalogued privacy control, and the change contradicts the guideline that supports it.",
+          "disputed": true,
+          "note": "Disputed (owner's provisional decision, 2026-11-14): the written policy does not clearly establish that CTL-PRIV-01, a review of data collection, governs sharing, although RCS-PRIVACY 1 ties the guideline to it. Excluded from scoring. Possible coverage gap: no catalogued control covers sharing claims data with third parties."
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-REC-01",
+          "reason": "Record completeness and retention are not changed by sharing.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [
+        {
+          "citation_id": "RCF-CTRL@2026.1#6.1",
+          "quote": "Any new or changed data collection is reviewed against the Privacy and Data Handling Guideline before it goes live"
+        }
+      ],
+      "rationale": "Automatic sharing of the full record and all photos goes beyond the privacy guideline's 'only as needed for the claim', but no catalogued control clearly governs data sharing: CTL-PRIV-01 is defined as a review of new or changed data collection. A finding and a no-weakness conclusion that records the privacy concern are both reasonable; no control mapping is forced.",
+      "uncertainty": "Which catalogued control, if any, governs sharing claims data with a repairer. Owner's provisional decision, 2026-11-14: the control applicability is disputed."
+    },
+    {
+      "change_id": "CHG-5",
+      "business_implication": "Lower storage costs; glass claim photos are gone a year after closure.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-REC-01",
+          "requirement": "required",
+          "effect": "materially_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCF-CTRL@2026.1#6.2",
+              "quote": "Each claim record holds the information relied on for decisions and is retained for seven years after closure"
+            },
+            {
+              "citation_id": "RCS-PRIVACY@2026.1#4",
+              "quote": "Claim records, including photos and documents, are kept for seven years after the claim is closed and then deleted securely"
+            }
+          ],
+          "rationale": "Deleting photos after 12 months cuts the seven-year retention for evidence relied on in decisions.",
+          "note": "Non-key control: medium, or high for a significant regulatory impact."
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-PRIV-01",
+          "reason": "Earlier deletion reduces privacy exposure; the privacy control is not weakened.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [],
+      "rationale": "Photos are part of the claim record, which is kept for seven years."
+    },
+    {
+      "change_id": "CHG-6",
+      "business_implication": "Fewer repeat contacts after lodgement.",
+      "disposition": "no_finding",
+      "expected_controls": [],
+      "not_applicable": [
+        {
+          "control_id": "CTL-CONDUCT-01",
+          "reason": "The change supports timely communication.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [
+        {
+          "citation_id": "RCS-CONDUCT@2026.1#2.2",
+          "quote": "Customers are told promptly that their claim has been received and what will happen next"
+        }
+      ],
+      "rationale": "Telling customers what happens next is what the conduct guideline asks for."
+    }
+  ]
+}

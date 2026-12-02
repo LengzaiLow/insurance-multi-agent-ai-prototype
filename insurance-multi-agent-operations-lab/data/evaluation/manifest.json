@@ -1,0 +1,64 @@
+{
+  "schema_version": "1",
+  "dev": {
+    "version": 3,
+    "note": "Development cases: used for diagnosis and for designing any later agent change.",
+    "cases": [
+      {
+        "proposal_id": "PRP-0001",
+        "proposal_path": "../proposals/PRP-0001.json",
+        "proposal_sha256": "76841a8969ee4500c298a79a7fc2e3733e54966985826aa881e270a92feeda12",
+        "reference_path": "references/REF-PRP-0001.v3.json",
+        "reference_sha256": "b7907e6dd224d1bb4b38da35f7455d117145280eca11814015f954c48683b2bb",
+        "purpose": "Existing demo proposal: field reduction, theft police report timing, photo evidence, identity re-verification, automated acknowledgement."
+      },
+      {
+        "proposal_id": "PRP-0002",
+        "proposal_path": "../proposals/PRP-0002.json",
+        "proposal_sha256": "c38d3b2fe1dc5e1234149e7c77ed17c87242d326e0854fddecccee9448fca0e4",
+        "reference_path": "references/REF-PRP-0002.v3.json",
+        "reference_sha256": "5c8b7eac911aa89502ff4d47480758bbd808dfc9bcf6f79eef0b36dfd36540ec",
+        "purpose": "Existing demo proposal: third-party lodgement, account takeover, duplicate check, data sharing, retention, a decoy."
+      },
+      {
+        "proposal_id": "PRP-0003",
+        "proposal_path": "proposals/PRP-0003.json",
+        "proposal_sha256": "0306024ae6d76ffd01f33601b8ed08da68e77a9ed38e7cfa8edd89ce98763679",
+        "reference_path": "references/REF-PRP-0003.v2.json",
+        "reference_sha256": "b04c4176e3b52426a4798a4f724c93206f2f1d97e5888a78236f617f0a28a0ad",
+        "purpose": "Evidence thresholds and exclusions (high versus critical on one control), fraud screening exemption, a decoy and an ambiguous evidence-type change."
+      },
+      {
+        "proposal_id": "PRP-0004",
+        "proposal_path": "proposals/PRP-0004.json",
+        "proposal_sha256": "eb34a3ae8ee58b9a485ccf418eac9397fd821fe8de40c66e8021e0c3f2721716",
+        "reference_path": "references/REF-PRP-0004.v2.json",
+        "reference_sha256": "ed65369d076954cdffe60c8534f4830b090796372b2d7ac21457d99c4fea7fb6",
+        "purpose": "Vulnerability flag, misleading automated message, acknowledgement timing, a decoy, and re-verification described as optional for some customers."
+      }
+    ]
+  },
+  "held_out": {
+    "version": 3,
+    "frozen_on": "2026-11-14",
+    "note": "Held-out cases are not published in this public repository. They are kept private so that they remain a sealed test of future agent changes: no held-out proposal, reference assessment, expected answer or case description is included here.",
+    "cases": []
+  },
+  "changelog": [
+    {
+      "version": 1,
+      "on": "2026-11-13",
+      "note": "Draft reference set for the owner's review (not approved)."
+    },
+    {
+      "version": 2,
+      "on": "2026-11-13",
+      "note": "References v2 (alternative readings, applicability corrections, policy versions); still drafts, not approved."
+    },
+    {
+      "version": 3,
+      "on": "2026-11-14",
+      "note": "Owner's provisional decisions on four items (PRP-0001 v3, PRP-0002 v3 and two held-out references); draft, project-reviewed, not professionally validated. Split membership unchanged."
+    }
+  ]
+}

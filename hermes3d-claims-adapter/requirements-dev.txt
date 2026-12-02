@@ -1,0 +1,2 @@
+# Test tooling. The claims assistant itself is installed separately: pip install -e <clone>
+pytest>=8

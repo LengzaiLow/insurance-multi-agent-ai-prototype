@@ -1,0 +1,39 @@
+{
+  "artifact_kind": "proposal",
+  "title": "Faster evidence handling for small and fire damage claims",
+  "process_area": "motor_claims_intake",
+  "problem_statement": "Customers with small damage claims wait days for an assessor visit or a repairer quote, and some glass claims are held for checks before repair. Customers whose first language is not English abandon the online claim form more often than other customers.",
+  "proposed_changes": [
+    {
+      "change_id": "CHG-1",
+      "summary": "Accept photo-only damage evidence for repair estimates up to 5,000 dollars",
+      "detail": "Today an assessor inspection or a repairer quote is needed above 3,000 dollars. Raising the photo-only limit to 5,000 dollars would let more customers finish their claim online."
+    },
+    {
+      "change_id": "CHG-2",
+      "summary": "Accept photo-only evidence for fire damage claims where the repair estimate is under 3,000 dollars",
+      "detail": "Small fire damage, such as a scorched dashboard or a burnt seat, could be handled in the same way as small collision damage."
+    },
+    {
+      "change_id": "CHG-3",
+      "summary": "Stop screening glass claims under 500 dollars against the fraud indicators",
+      "detail": "Screening holds some glass claims for a manual check, which delays repairs for very small amounts."
+    },
+    {
+      "change_id": "CHG-4",
+      "summary": "Offer the online claim form in five more languages",
+      "detail": null
+    },
+    {
+      "change_id": "CHG-5",
+      "summary": "Let customers upload a dashcam video instead of photos for collision claims",
+      "detail": "Many customers already have a dashcam recording of the incident and the damage."
+    }
+  ],
+  "expected_benefits": [
+    "Faster settlement of small claims",
+    "Fewer assessor visits",
+    "More customers able to claim online"
+  ],
+  "submitted_by": "STF-001"
+}

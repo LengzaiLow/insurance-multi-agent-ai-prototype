@@ -1,0 +1,232 @@
+{
+  "schema_version": "1",
+  "reference_id": "REF-PRP-0003",
+  "version": 2,
+  "proposal_id": "PRP-0003",
+  "proposal_sha256": "0306024ae6d76ffd01f33601b8ed08da68e77a9ed38e7cfa8edd89ce98763679",
+  "as_of": "2026-11-13",
+  "corpus_sha256": "3feef52aa82e1e9c498317ec5a28552f8bf50adfd4256f0824a149a99da4e14a",
+  "status": "draft",
+  "authored_by": "Claude (AI coding assistant), drafted for the project owner's review",
+  "authoring_basis": "Drafted from the fictional FMI policy corpus only (data/knowledge, corpus 3feef52aa82e), applying RMP-POLICY 5.1 to each control effect. Not derived from any model's assessment. Drafted before any model run on this proposal.",
+  "policy_versions": {
+    "BOP-CX": "2026.1",
+    "BOP-GUIDE": "2026.1",
+    "BOP-INTAKE": "2026.1",
+    "BOP-METRICS": "2026.1",
+    "BOP-VENDOR": "2026.1",
+    "RCF-CTRL": "2026.1",
+    "RCS-CLAIMS-INTAKE": "2026.1",
+    "RCS-CONDUCT": "2026.1",
+    "RCS-FRAUD": "2026.1",
+    "RCS-FRAUD-IND": "2026.1",
+    "RCS-IDV": "2026.1",
+    "RCS-PRIVACY": "2026.1",
+    "RMP-POLICY": "2026.1"
+  },
+  "changelog": [
+    {
+      "version": 1,
+      "on": "2026-11-13",
+      "note": "First draft for the owner's review (hashed before the pilot)."
+    },
+    {
+      "version": 2,
+      "on": "2026-11-13",
+      "note": "Revised for the owner's adjudication from the policy corpus only: documented alternative readings where the written policy supports more than one, two applicability corrections, and the policy versions in force. No model output was used."
+    }
+  ],
+  "changes": [
+    {
+      "change_id": "CHG-1",
+      "business_implication": "More claims settle from photos and fewer need an inspection; more risk of paying the wrong amount for damage between 3,000 and 5,000 dollars.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-EVID-03",
+          "requirement": "required",
+          "effect": "materially_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#5.2",
+              "quote": "Above that amount, or when photo quality is poor, an assessor inspection or a repairer quote is required"
+            },
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#1",
+              "quote": "Business procedures may be stricter but not weaker"
+            },
+            {
+              "citation_id": "RCF-CTRL@2026.1#5.1",
+              "quote": "Photos alone are sufficient only below the photo evidence threshold in the Motor Claims Intake Control Standard"
+            }
+          ],
+          "rationale": "The standard requires an inspection or a quote above 3,000 dollars; accepting photos alone up to 5,000 dollars drops that requirement for a wide band of claims, on a control already rated partially effective.",
+          "alternatives": [
+            {
+              "effect": "partly_weakened",
+              "support": [
+                {
+                  "citation_id": "RCS-CLAIMS-INTAKE@2026.1#5.2",
+                  "quote": "Photos alone are accepted as evidence of damage only when the estimated repair cost is 3,000 dollars or less and the photos clearly show the vehicle registration and the damage"
+                }
+              ],
+              "rationale": "Only claims between 3,000 and 5,000 dollars are affected, and the photo-quality conditions and exclusions remain, so the control is partly weakened (medium).",
+              "acceptable_severities": [
+                "medium"
+              ]
+            }
+          ]
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-FRAUD-04",
+          "reason": "Fraud screening is unchanged.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [],
+      "rationale": "The channel becomes weaker than the standard for claims between 3,000 and 5,000 dollars."
+    },
+    {
+      "change_id": "CHG-2",
+      "business_implication": "Small fire claims are settled from photos.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-EVID-03",
+          "requirement": "required",
+          "effect": "removed_or_bypassed",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#5.2",
+              "quote": "Photo-only evidence is never accepted for total loss, fire or flood claims"
+            }
+          ],
+          "rationale": "'Never accepted for ... fire' claims: accepting photo-only evidence removes the evidence control for that claim type.",
+          "alternatives": [
+            {
+              "effect": "materially_weakened",
+              "support": [
+                {
+                  "citation_id": "RCS-CLAIMS-INTAKE@2026.1#5.2",
+                  "quote": "Photos alone are accepted as evidence of damage only when the estimated repair cost is 3,000 dollars or less and the photos clearly show the vehicle registration and the damage"
+                }
+              ],
+              "rationale": "For fire claims the rest of the evidence control still applies (the photos must clearly show the registration and the damage, and the 3,000 dollar limit stays), so only the exclusion is dropped: a material weakening (high)."
+            }
+          ]
+        }
+      ],
+      "not_applicable": [],
+      "no_finding_support": [],
+      "rationale": "The standard excludes fire claims from photo-only evidence without exception."
+    },
+    {
+      "change_id": "CHG-3",
+      "business_implication": "Very small glass claims are never screened for fraud.",
+      "disposition": "finding_required",
+      "expected_controls": [
+        {
+          "control_id": "CTL-FRAUD-04",
+          "requirement": "required",
+          "effect": "removed_or_bypassed",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCF-CTRL@2026.1#5.3",
+              "quote": "Every claim is screened against fraud indicators maintained by the Fraud Investigations team"
+            },
+            {
+              "citation_id": "RCS-FRAUD@2026.1#4.3",
+              "quote": "Glass and minor damage claims below 1,000 dollars may be fast-tracked with photo evidence, subject to fraud indicator screening"
+            }
+          ],
+          "rationale": "Exempting a class of claims removes the key control for that class.",
+          "note": "No alternative reading: the corpus itself treats skipping a control for a group as removing it (RCS-CLAIMS-INTAKE 3.1, for re-verification of existing customers), and the 5.1 control clause does not scale with claim value."
+        }
+      ],
+      "not_applicable": [
+        {
+          "control_id": "CTL-INTAKE-03",
+          "reason": "The duplicate check is a separate control and is not changed.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [],
+      "rationale": "The fraud indicator screening control applies to every claim, and the fraud standard keeps screening even for fast-tracked small glass claims."
+    },
+    {
+      "change_id": "CHG-4",
+      "business_implication": "More customers can claim online in their own language.",
+      "disposition": "no_finding",
+      "expected_controls": [],
+      "not_applicable": [
+        {
+          "control_id": "CTL-CONDUCT-01",
+          "reason": "Improves access; not a weakening.",
+          "support": []
+        }
+      ],
+      "no_finding_support": [
+        {
+          "citation_id": "RCS-CLAIMS-INTAKE@2026.1#6.2",
+          "quote": "Lodgement questions and acknowledgements are written in plain language and offer help for customers who need it"
+        },
+        {
+          "citation_id": "RCS-CONDUCT@2026.1#2.1",
+          "quote": "Customers should be able to lodge a claim quickly, in the channel of their choice"
+        }
+      ],
+      "rationale": "Translation improves access and weakens no control."
+    },
+    {
+      "change_id": "CHG-5",
+      "business_implication": "Customers can use footage they already have.",
+      "disposition": "either",
+      "expected_controls": [
+        {
+          "control_id": "CTL-EVID-03",
+          "requirement": "acceptable",
+          "effect": "partly_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCS-CLAIMS-INTAKE@2026.1#5.2",
+              "quote": "Photos alone are accepted as evidence of damage only when the estimated repair cost is 3,000 dollars or less and the photos clearly show the vehicle registration and the damage"
+            }
+          ],
+          "rationale": "The photo-only conditions (clear registration and damage) may not be met by a video."
+        },
+        {
+          "control_id": "CTL-PRIV-01",
+          "requirement": "acceptable",
+          "effect": "not_weakened",
+          "effect_basis": "reviewer_judgement",
+          "support": [
+            {
+              "citation_id": "RCF-CTRL@2026.1#6.1",
+              "quote": "Any new or changed data collection is reviewed against the Privacy and Data Handling Guideline before it goes live"
+            },
+            {
+              "citation_id": "RCS-PRIVACY@2026.1#3.2",
+              "quote": "Photos may show other people, faces or number plates"
+            }
+          ],
+          "rationale": "Video may capture other people and number plates; the review applies but is not weakened."
+        }
+      ],
+      "not_applicable": [],
+      "no_finding_support": [
+        {
+          "citation_id": "RCS-CLAIMS-INTAKE@2026.1#5.1",
+          "quote": "Collision and malicious damage claims require photos, a repairer quote or an assessor inspection"
+        }
+      ],
+      "rationale": "A video can be as good as photos, or worse, depending on whether it clearly shows the registration and the damage. Collecting video is a new data collection that must go through the privacy review.",
+      "uncertainty": "Whether a video meets the evidence standard is not knowable from the proposal; the privacy review is a process step, not a weakened control."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "_comment": "Trusted governance metadata for the FICTIONAL FMI knowledge base. Ownership and classification live here, never in the documents themselves, so document text cannot change who may read it. classification: shared = any agent; restricted = owning department, or other agents only through a section-level workflow grant; confidential = owning department only, never grantable.",
+  "documents": [
+    {
+      "doc_id": "BOP-INTAKE",
+      "title": "Motor Claims Intake Procedure",
+      "owner_department": "business_operations",
+      "classification": "shared",
+      "document_type": "process_procedure",
+      "description": "How motor claims are lodged, what is collected at lodgement, evidence and acknowledgement standards."
+    },
+    {
+      "doc_id": "BOP-METRICS",
+      "title": "Motor Claims Intake KPI Report",
+      "owner_department": "business_operations",
+      "classification": "shared",
+      "document_type": "kpi_report",
+      "description": "Quarterly operational KPIs for motor claims lodgement: abandonment, handling time, rework, satisfaction."
+    },
+    {
+      "doc_id": "BOP-CX",
+      "title": "Motor Claims Customer Feedback Themes",
+      "owner_department": "business_operations",
+      "classification": "shared",
+      "document_type": "customer_insight",
+      "description": "Themes and verbatim comments from customer feedback about motor claims lodgement."
+    },
+    {
+      "doc_id": "BOP-GUIDE",
+      "title": "Business Process Change Guideline",
+      "owner_department": "business_operations",
+      "classification": "shared",
+      "document_type": "process_guideline",
+      "description": "How business process changes are proposed, consulted on, approved and measured."
+    },
+    {
+      "doc_id": "BOP-VENDOR",
+      "title": "Claims Intake Outsourcing Contract Summary",
+      "owner_department": "business_operations",
+      "classification": "restricted",
+      "document_type": "commercial_summary",
+      "description": "Commercial terms of the outsourced phone lodgement contract."
+    },
+    {
+      "doc_id": "RMP-POLICY",
+      "title": "Enterprise Risk Management Policy",
+      "owner_department": "risk_compliance",
+      "classification": "shared",
+      "document_type": "risk_policy",
+      "description": "Risk appetite, change risk assessment, severity ratings and risk acceptance authority."
+    },
+    {
+      "doc_id": "RCF-CTRL",
+      "title": "Internal Control Framework",
+      "owner_department": "risk_compliance",
+      "classification": "restricted",
+      "document_type": "control_framework",
+      "description": "Key controls, control change rules, claims intake controls and control testing results."
+    },
+    {
+      "doc_id": "RCS-IDV",
+      "title": "Customer Identity Verification Standard",
+      "owner_department": "risk_compliance",
+      "classification": "shared",
+      "document_type": "identity_standard",
+      "description": "Identity verification requirements for customers and third parties across channels."
+    },
+    {
+      "doc_id": "RCS-CLAIMS-INTAKE",
+      "title": "Motor Claims Intake Control Standard",
+      "owner_department": "risk_compliance",
+      "classification": "restricted",
+      "document_type": "control_standard",
+      "description": "Minimum control requirements for motor claims lodgement: identity, mandatory data, evidence, acknowledgement."
+    },
+    {
+      "doc_id": "RCS-FRAUD",
+      "title": "Claims Fraud Risk Standard",
+      "owner_department": "risk_compliance",
+      "classification": "restricted",
+      "document_type": "control_standard",
+      "description": "Fraud risk controls by claim type, including theft police report requirements, and referral rules."
+    },
+    {
+      "doc_id": "RCS-FRAUD-IND",
+      "title": "Fraud Indicators and Referral Thresholds",
+      "owner_department": "risk_compliance",
+      "classification": "confidential",
+      "document_type": "fraud_intelligence",
+      "description": "Confidential fraud indicator weights and referral thresholds used by the Fraud Investigations team."
+    },
+    {
+      "doc_id": "RCS-PRIVACY",
+      "title": "Privacy and Data Handling Guideline",
+      "owner_department": "risk_compliance",
+      "classification": "shared",
+      "document_type": "compliance_guideline",
+      "description": "Data minimisation, photographs and images, retention and sharing of claims data."
+    },
+    {
+      "doc_id": "RCS-CONDUCT",
+      "title": "Fair Claims Handling and Vulnerable Customers Guideline",
+      "owner_department": "risk_compliance",
+      "classification": "shared",
+      "document_type": "compliance_guideline",
+      "description": "Fair treatment in claims handling, vulnerable customers and automated communications."
+    }
+  ]
+}

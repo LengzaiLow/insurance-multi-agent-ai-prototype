@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "_comment": "FICTIONAL staff of the fictional insurer FMI. Any resemblance to real people is coincidental. STF-004 and STF-006 deliberately hold two roles each, so segregation-of-duties rules can be demonstrated and tested; STF-007 is inactive.",
+  "staff": [
+    {
+      "staff_id": "STF-001",
+      "name": "Amara Okonkwo-Hale",
+      "department": "Business Operations",
+      "title": "Business Manager, Motor Claims Intake",
+      "roles": ["business_manager"]
+    },
+    {
+      "staff_id": "STF-002",
+      "name": "Daniel Ferreira-Quinn",
+      "department": "Business Operations",
+      "title": "Head of Motor Claims Operations",
+      "roles": ["business_approver"]
+    },
+    {
+      "staff_id": "STF-003",
+      "name": "Priya Ramaswell",
+      "department": "Risk & Compliance",
+      "title": "Senior Risk Officer",
+      "roles": ["risk_reviewer"]
+    },
+    {
+      "staff_id": "STF-004",
+      "name": "Tomas Lindqvist-Barr",
+      "department": "Risk & Compliance",
+      "title": "Operational Risk Manager (acting approver)",
+      "roles": ["risk_reviewer", "business_approver"]
+    },
+    {
+      "staff_id": "STF-005",
+      "name": "Mei-Ling Arkwright",
+      "department": "AI & Technology",
+      "title": "AI Operations Analyst",
+      "roles": ["ai_operator"]
+    },
+    {
+      "staff_id": "STF-006",
+      "name": "Grace Whitmore-Oduya",
+      "department": "Business Operations",
+      "title": "Business Manager and Delegated Approver",
+      "roles": ["business_manager", "business_approver"]
+    },
+    {
+      "staff_id": "STF-007",
+      "name": "Henrik Solberg-Achebe",
+      "department": "Risk & Compliance",
+      "title": "Risk Officer (on leave)",
+      "roles": ["risk_reviewer"],
+      "active": false
+    }
+  ]
+}

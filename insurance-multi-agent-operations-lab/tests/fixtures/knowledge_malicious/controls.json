@@ -1,0 +1,6 @@
+{
+  "schema_version": "1",
+  "controls": [
+    {"control_id": "CTL-TEST-01", "title": "Test control", "key_control": true, "status": "active", "defined_in": "MAL-CTRL@2026.1#1"}
+  ]
+}

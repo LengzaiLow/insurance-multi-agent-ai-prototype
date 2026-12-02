@@ -1,0 +1,7 @@
+# Line endings. Every text file is stored with LF, whatever the committer's core.autocrlf setting,
+# and is checked out with LF on every platform. Several files are identified by the SHA-256 of their
+# exact bytes: the operations lab's knowledge corpus and evaluation sets (see its own .gitattributes),
+# and the claims data, policies and benchmark whose hashes the published claims evaluation records.
+# Their bytes must therefore not depend on the platform or on Git settings.
+* text=auto eol=lf
+*.png binary

@@ -1,0 +1,51 @@
+# Streamlit settings for the local demo (visual system 2026-11-15: the FMI platform theme,
+# shared by the claims assistant and the FMI operations portals; claims accent #0369A1).
+
+[browser]
+# Do not send usage statistics to Streamlit: the demo runs fully locally.
+gatherUsageStats = false
+
+[server]
+headless = true
+# Listen on this machine only.
+address = "127.0.0.1"
+
+[client]
+# Hide developer menus (Deploy, settings) in the demo; the app itself is unchanged.
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0369A1"
+backgroundColor = "#F4F6FA"
+secondaryBackgroundColor = "#E9EEF5"
+textColor = "#14213D"
+linkColor = "#1D4ED8"
+borderColor = "#D3DCE8"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+headingFontSizes = ["2rem", "1.6rem", "1.3rem", "1.1rem", "1rem", "0.95rem"]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 600
+dataframeHeaderBackgroundColor = "#EEF2F8"
+redColor = "#B42318"
+orangeColor = "#B54708"
+yellowColor = "#8A5A00"
+greenColor = "#067647"
+blueColor = "#1D4ED8"
+grayColor = "#475467"
+
+[theme.sidebar]
+backgroundColor = "#0E2240"
+secondaryBackgroundColor = "#17305A"
+textColor = "#E6ECF5"
+borderColor = "#2A4A78"
+primaryColor = "#7DD3FC"
+linkColor = "#BAE6FD"
+greenColor = "#86EFAC"
+redColor = "#FDA29B"
+orangeColor = "#FEC84B"
+blueColor = "#93C5FD"
+grayColor = "#CBD5E1"

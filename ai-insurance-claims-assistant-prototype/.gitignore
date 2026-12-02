@@ -1,0 +1,37 @@
+# Python build artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local configuration - copy .env.example to .env
+.env
+.env.*
+!.env.example
+
+# PRIVATE learning reports - must never be committed or published
+local_learning_reports/
+
+# Runtime audit logs of generated reviews
+audit_logs/
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit local secrets (Milestone 6)
+.streamlit/secrets.toml

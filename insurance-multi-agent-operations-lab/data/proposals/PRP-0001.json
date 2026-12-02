@@ -1,0 +1,15 @@
+{
+  "artifact_kind": "proposal",
+  "title": "Simplify motor claims intake",
+  "process_area": "motor_claims_intake",
+  "problem_statement": "Customers abandon the online motor claim form before finishing it. The form asks for 38 fields, and many customers do not have a police report number to hand when they start.",
+  "proposed_changes": [
+    {"change_id": "CHG-1", "summary": "Reduce the online claim form from 38 to 12 fields", "detail": null},
+    {"change_id": "CHG-2", "summary": "Make the police report number optional at lodgement for theft", "detail": null},
+    {"change_id": "CHG-3", "summary": "Accept photo-only damage evidence for claims under the threshold", "detail": null},
+    {"change_id": "CHG-4", "summary": "Skip identity re-verification for existing customers", "detail": null},
+    {"change_id": "CHG-5", "summary": "Send an automatic acknowledgement within one minute", "detail": null}
+  ],
+  "expected_benefits": ["Lower form abandonment", "Faster first notice of loss"],
+  "submitted_by": "STF-001"
+}

@@ -1,0 +1,80 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---- Credentials and local configuration ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+service-account*.json
+.streamlit/secrets.toml
+
+# ---- Test, type-check and lint caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+.ipynb_checkpoints/
+
+# ---- Runtime data: workflow database, audit logs, generated reports, logs ----
+var/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+audit_logs/
+audit_*.jsonl
+generated_reports/
+reports/generated/
+report_snapshots/
+outputs/
+logs/
+*.log
+*.tmp
+
+# ---- Private learning documentation (never commit) ----
+local_learning_reports/
+private/
+IMPLEMENTATION_REPORT.md
+*.private.md
+
+# ---- Local model / vector store artefacts ----
+.chroma/
+chroma_db/
+vector_store/
+*.gguf
+
+# ---- Editors and operating systems ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

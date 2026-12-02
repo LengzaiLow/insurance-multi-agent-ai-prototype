@@ -1,0 +1,83 @@
+# Repository-wide protections. Each project folder also has its own .gitignore.
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+
+# ---- Credentials and local configuration (nothing in this project needs secrets) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+service-account*.json
+.streamlit/secrets.toml
+
+# ---- Runtime state: databases, audit logs, generated reports, evaluation outputs ----
+var/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+audit_logs/
+audit_*.jsonl
+report_snapshots/
+generated_reports/
+outputs/
+logs/
+*.log
+*.tmp
+
+# ---- Private development material (never published) ----
+local_learning_reports/
+private/
+IMPLEMENTATION_REPORT.md
+*.private.md
+CLAUDE.md
+.claude/
+PRIVATE_*
+
+# ---- Sealed held-out evaluation cases (kept private) ----
+insurance-multi-agent-operations-lab/data/evaluation/proposals/PRP-0005.json
+insurance-multi-agent-operations-lab/data/evaluation/proposals/PRP-0006.json
+insurance-multi-agent-operations-lab/data/evaluation/proposals/PRP-0007.json
+insurance-multi-agent-operations-lab/data/evaluation/references/REF-PRP-0005.*
+insurance-multi-agent-operations-lab/data/evaluation/references/REF-PRP-0006.*
+insurance-multi-agent-operations-lab/data/evaluation/references/REF-PRP-0007.*
+
+# ---- Local models ----
+*.gguf
+.chroma/
+vector_store/
+
+# ---- Hermes3D is a separate repository; do not nest a clone here by accident ----
+Hermes3D/
+
+# ---- Test and tool caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+
+# ---- Editors and operating systems ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

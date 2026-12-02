@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insurance-multi-agent-operations-lab"
+version = "0.1.0"
+description = "Local multi-agent insurance operations prototype: typed agent messages, persistent workflows and mandatory human approvals."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+# Only what the code imports. Each milestone adds its dependencies when first used
+# (M3 added the Ollama SDK, M5 adds Streamlit). SQLite comes from the standard library.
+dependencies = [
+    "pydantic>=2.7,<3",
+    "ollama>=0.6,<1",  # official Ollama Python SDK, local inference only (M3)
+    "httpx>=0.27",  # used directly for Ollama's /api/version and timeout errors (M3)
+    "streamlit>=1.44,<2",  # the department portals (M5); 1.44+ for badges and fragments
+]
+
+[project.scripts]
+opslab = "ops_lab.cli:main"  # M4 operational CLI; also available as: python -m ops_lab
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]  # lets tests import the shared helpers in tests/fakes.py
+# Live-model tests (from M3) need a running Ollama server and are opt-in: pytest -m ollama
+addopts = "-ra --strict-markers -m 'not ollama'"
+markers = [
+    "integration: exercises the store, engine and services together on a real SQLite file",
+    "ollama: needs a running local Ollama server with the configured model",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
